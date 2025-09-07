@@ -1,0 +1,13 @@
+{
+  "name": "abrigo-animais",
+  "version": "1.0.0",
+  "description": "Sistema de abrigo de animais",
+  "main": "abrigo-animais.js",
+  "type": "module",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
